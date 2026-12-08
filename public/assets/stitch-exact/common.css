@@ -81,3 +81,6 @@ html:has(body[data-theme=dark])::-webkit-scrollbar-thumb,body.stitch-exact[data-
 }
 
 .article-resource-links{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:24px}.article-resource-links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid currentColor;border-radius:10px;text-decoration:none;line-height:1.5}
+
+/* touch targets: at least 44px */
+.sx-site-brand,header a,footer a{min-height:44px;display:inline-flex;align-items:center}
