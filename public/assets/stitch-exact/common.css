@@ -84,3 +84,4 @@ html:has(body[data-theme=dark])::-webkit-scrollbar-thumb,body.stitch-exact[data-
 
 /* touch targets: at least 44px */
 .sx-site-brand,header a,footer a{min-height:44px;display:inline-flex;align-items:center}
+.sx-footer-legal a{min-width:44px;justify-content:center}
